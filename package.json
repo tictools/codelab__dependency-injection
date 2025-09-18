@@ -11,7 +11,8 @@
     "format": "prettier --write .",
     "test": "jest",
     "test:coverage": "jest --coverage",
-    "test:watch": "jest --watchAll"
+    "test:watch": "jest --watchAll --coverage",
+    "ts:watch": "tsc --watch --noEmit"
   },
   "devDependencies": {
     "@eslint/css": "^0.9.0",
