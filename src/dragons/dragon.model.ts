@@ -20,3 +20,8 @@ export const dragonTypesToUIOptions = (): string =>
       ([key, value]) => `<option value="${value}">${key.charAt(0).toUpperCase() + key.slice(1).toLowerCase()}</option>`
     )
     .join('')
+
+export interface DragonRespository {
+  createDragon: (dragonFormData: FormData) => Promise<Dragon>
+  findDragonById: (id: string) => Promise<Dragon>
+}
