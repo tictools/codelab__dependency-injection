@@ -1,12 +1,12 @@
 type ProviderRecord = Record<string, unknown>
 
-interface InjectorOperations {
-  initProviders: (providers: ProviderRecord) => void
+interface InjectorService {
+  initProviders: (providers?: ProviderRecord) => void
   addProviders: (providers: ProviderRecord) => void
   inject: <T>(name: string) => T
 }
 
-export class Injector implements InjectorOperations {
+export class Injector implements InjectorService {
   private providers: ProviderRecord = {}
 
   initProviders(providers: ProviderRecord = {}) {
