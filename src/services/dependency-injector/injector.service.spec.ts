@@ -1,10 +1,10 @@
-import { Injector } from './injector.service'
+import { InjectorService } from './injector.service'
 
 describe('Injector Service', () => {
-  let injector: Injector
+  let injector: InjectorService
 
   beforeEach(() => {
-    injector = new Injector()
+    injector = new InjectorService()
     injector.initProviders()
   })
 
